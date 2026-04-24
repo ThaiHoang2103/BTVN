@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trang Cá Nhân</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="logo">MyProfile</div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="#about">Giới thiệu</a></li>
+                <li><a href="#skills">Kỹ năng</a></li>
+                <li><a href="#education">Học vấn</a></li>
+                <li><a href="#contact">Liên hệ</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="layout">
+        
+        <aside id="about" class="sidebar card">
+            <img src="https://via.placeholder.com/150" alt="Ảnh đại diện" class="avatar">
+            <h1>Nguyễn Văn A</h1>
+            <p>Xin chào! Tôi là một <strong>sinh viên đam mê công nghệ</strong> và lập trình. Tôi luôn thích tìm tòi những kiến thức mới và <em>áp dụng chúng vào thực tế</em>. Mục tiêu của tôi là trở thành một lập trình viên Fullstack.</p>
+            <div class="social-links">
+                <a href="https://github.com" target="_blank">GitHub</a>
+                <a href="https://linkedin.com" target="_blank">LinkedIn</a>
+                <a href="mailto:email@example.com">Email</a>
+            </div>
+        </aside>
+
+        <article class="content">
+            
+            <section id="skills" class="card alt-bg">
+                <h2>Kỹ năng</h2>
+                <ul class="skill-list">
+                    <li>💻 Lập trình Web
+                        <ul>
+                            <li>HTML5 & CSS3</li>
+                            <li>JavaScript</li>
+                        </ul>
+                    </li>
+                    <li>🐍 Lập trình Python</li>
+                    <li>🗄️ Cơ sở dữ liệu (MySQL)</li>
+                    <li>🎨 Thiết kế UI/UX cơ bản</li>
+                    <li>🤝 Làm việc nhóm & Giao tiếp</li>
+                </ul>
+            </section>
+
+            <section id="education" class="card">
+                <h2>Học vấn</h2>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Giai đoạn</th>
+                            <th>Trường</th>
+                            <th>Năm</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Đại học</td>
+                            <td>Đại học Việt Nhật (VJU)</td>
+                            <td>2023 - 2027</td>
+                        </tr>
+                        <tr>
+                            <td>Cấp 3</td>
+                            <td>THPT Chuyên</td>
+                            <td>2020 - 2023</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+
+            <section id="contact" class="card alt-bg">
+                <h2>Liên hệ với tôi</h2>
+                <form action="#" method="POST">
+                    <div class="form-group">
+                        <label for="name">Tên của bạn:</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email">Email:</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    
+                    <div class="form-group radio-group">
+                        <label>Bạn là:</label>
+                        <input type="radio" id="student" name="role" value="student" checked>
+                        <label for="student">Student</label>
+                        
+                        <input type="radio" id="professional" name="role" value="professional">
+                        <label for="professional">Working professional</label>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Tin nhắn:</label>
+                        <textarea id="message" name="message" rows="4" required></textarea>
+                    </div>
+
+                    <div class="form-actions">
+                        <button type="submit" class="btn btn-primary">Gửi đi</button>
+                        <button type="reset" class="btn btn-secondary">Xóa form</button>
+                    </div>
+                </form>
+            </section>
+        </article>
+    </main>
+
+</body>
+</html>

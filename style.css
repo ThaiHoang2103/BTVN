@@ -1,0 +1,270 @@
+:root {
+    --primary-color: #2c7a7b; 
+    --secondary-color: #e27d60; 
+    --bg-color: #f0f4f8;
+    --card-bg-1: #ffffff;
+    --card-bg-2: #f8fafc;
+    --text-color: #333333;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    line-height: 1.6;
+}
+
+h1 {
+    font-size: 36px;
+    line-height: 1.5;
+    color: var(--primary-color);
+    margin-bottom: 12px;
+}
+
+h2 {
+    color: var(--primary-color);
+    margin-bottom: 16px;
+    border-bottom: 2px solid var(--primary-color);
+    display: inline-block;
+}
+
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #1a202c;
+    color: white;
+    padding: 16px 40px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.navbar .logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    text-underline-offset: 4px;
+}
+
+
+.nav-links a:hover {
+    color: var(--secondary-color);
+    text-decoration: underline;
+}
+
+
+.card {
+    background-color: var(--card-bg-1);
+    padding: 24px;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+    margin-bottom: 24px;
+}
+
+.alt-bg {
+    background-color: var(--card-bg-2);
+}
+
+.avatar {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 16px;
+    border: 3px solid var(--primary-color);
+}
+
+.social-links {
+    display: flex;
+    gap: 16px;
+    margin-top: 16px;
+}
+
+.social-links a {
+    color: var(--primary-color);
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s, text-decoration 0.3s;
+    text-underline-offset: 4px;
+}
+
+.social-links a:hover {
+    color: var(--secondary-color);
+    text-decoration: underline;
+}
+
+/* Danh sách kỹ năng */
+.skill-list {
+    list-style-type: none;
+}
+
+.skill-list > li {
+    margin-bottom: 12px;
+    font-weight: 600;
+    background: #fff;
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #e2e8f0;
+}
+
+.skill-list ul {
+    list-style-type: circle;
+    margin-left: 30px;
+    margin-top: 8px;
+    font-weight: normal;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+th {
+    background-color: var(--primary-color);
+    color: white;
+}
+
+.form-group {
+    margin-bottom: 16px;
+    display: flex;
+    flex-direction: column;
+}
+
+.form-group label {
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.form-group input[type="text"],
+.form-group input[type="email"],
+.form-group textarea {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-family: inherit;
+    transition: all 0.3s;
+}
+
+/* Hiệu ứng Focus cho Input */
+.form-group input:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 3px rgba(44, 122, 123, 0.2); /* Glow effect */
+}
+
+.radio-group {
+    flex-direction: row;
+    align-items: center;
+    gap: 12px;
+}
+
+.radio-group label {
+    margin-bottom: 0;
+    font-weight: normal;
+    margin-right: 16px;
+}
+
+.form-actions {
+    display: flex;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.btn {
+    padding: 10px 24px;
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn-primary {
+    background-color: var(--primary-color);
+    color: white;
+}
+
+.btn-secondary {
+    background-color: #cbd5e0;
+    color: #2d3748;
+}
+
+/* Hiệu ứng Hover cho Button: Nhấc lên 2px */
+.btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+.btn-primary:hover {
+    background-color: #235f5f;
+}
+
+
+.layout {
+    padding: 20px;
+    display: block; /* Mobile: 1 cột */
+}
+
+
+@media (min-width: 768px) {
+    .skill-list {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 16px;
+    }
+    .skill-list > li {
+        width: calc(50% - 8px); /* 2 cột kỹ năng */
+    }
+}
+
+
+@media (min-width: 1024px) {
+    .layout {
+        display: flex;
+        gap: 24px;
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 40px 20px;
+    }
+    
+    .sidebar {
+        width: 300px;
+        flex-shrink: 0;
+        align-self: flex-start; /* Giữ Sidebar cố định bên trái */
+    }
+    
+    .content {
+        flex: 1;
+    }
+
+    .skill-list > li {
+        width: calc(33.333% - 11px); /* 3 cột kỹ năng trên Desktop */
+    }
+}
